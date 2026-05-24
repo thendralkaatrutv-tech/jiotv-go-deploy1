@@ -1,0 +1,14 @@
+services:
+  jiotv_go:
+    image: ghcr.io/jiotv-go/jiotv_go
+    ports:
+      - "5001:5001"
+    volumes:
+      - jiotv_go:/app/.jiotv_go
+    environment:
+      - JIOTV_PATH_PREFIX=/app/.jiotv_go
+      - TZ=Asia/Kolkata
+      - JIOTV_DRM=true
+
+volumes:
+  jiotv_go:
